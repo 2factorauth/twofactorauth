@@ -1,11 +1,11 @@
 {
   "Eastern Bank": {
     "domain": "easternbank.com",
-    "contact": {
-      "facebook": "easternbank",
-      "twitter": "easternbank",
-      "form": "https://www.easternbank.com/form/customer-feedback"
-    },
+    "tfa": [
+      "sms",
+      "email"
+    ],
+    "documentation": "https://www.easternbank.com/mobile-online-banking-upgrade/login-forgot-username",
     "regions": [
       "us"
     ],
