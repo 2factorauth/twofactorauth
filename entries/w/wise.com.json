@@ -8,13 +8,14 @@
       "sms",
       "call",
       "totp",
+      "u2f",
       "custom-software"
     ],
     "custom-software": [
       "Wise App"
     ],
     "documentation": "https://wise.com/help/articles/2932125",
-    "notes": "SMS 2FA must be enabled before software methods can be enabled.",
+    "notes": "New devices require approval by email or, for eligible customers, a selfie. In Singapore, Malaysia, the UAE and the Philippines, only passkeys and the Wise app are available for 2-step verification.",
     "categories": [
       "finance"
     ]
