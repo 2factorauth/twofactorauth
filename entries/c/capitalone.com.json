@@ -4,12 +4,17 @@
     "tfa": [
       "sms",
       "email",
-      "custom-software"
+      "custom-software",
+      "custom-hardware"
     ],
     "custom-software": [
       "Capital One App"
     ],
+    "custom-hardware": [
+      "AirKey-enabled Capital One card"
+    ],
     "documentation": "https://www.capitalone.com/digital/mobile-app-verification/",
+    "notes": "AirKey requires an eligible card and an NFC-enabled phone running the Capital One mobile app.",
     "regions": [
       "us"
     ],
