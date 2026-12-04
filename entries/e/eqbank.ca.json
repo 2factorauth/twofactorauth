@@ -2,8 +2,10 @@
   "EQ Bank": {
     "domain": "eqbank.ca",
     "tfa": [
-      "sms"
+      "sms",
+      "email"
     ],
+    "documentation": "https://www.eqbank.ca/about-us/help/common-questions#what-can-i-do-if-i-dont-receive-my-one-time-passcode-otp",
     "regions": [
       "ca"
     ],
