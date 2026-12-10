@@ -5,10 +5,14 @@
       "sms",
       "call",
       "totp",
-      "u2f"
+      "u2f",
+      "custom-software"
+    ],
+    "custom-software": [
+      "Yahoo apps"
     ],
     "documentation": "https://help.yahoo.com/kb/SLN5013.html",
-    "notes": "A recovery email or phone number is required for 2FA setup.",
+    "notes": "At least two account recovery methods are required to set up authenticator app codes.",
     "categories": [
       "email"
     ],
