@@ -2,10 +2,10 @@
   "HackerOne": {
     "domain": "hackerone.com",
     "tfa": [
-      "totp"
+      "totp",
+      "u2f"
     ],
-    "documentation": "https://docs.hackerone.com/hackers/two-factor-authentication.html",
-    "notes": "SMS-capable phone required for initial setup.",
+    "documentation": "https://docs.hackerone.com/en/articles/8410217-two-factor-authentication",
     "categories": [
       "security"
     ]
