@@ -1,0 +1,19 @@
+{
+  "TransUnion Canada": {
+    "domain": "transunion.ca",
+    "img": "transunion.com.svg",
+    "tfa": [
+      "sms",
+      "call",
+      "email"
+    ],
+    "documentation": "https://members.transunion.ca/tucan_en/passcodeRequired.page",
+    "notes": "Credit Monitoring may request a one-time code when signing in from an unrecognized device.",
+    "categories": [
+      "finance"
+    ],
+    "regions": [
+      "ca"
+    ]
+  }
+}
