@@ -2,9 +2,12 @@
   "Servus Credit Union": {
     "domain": "servus.ca",
     "tfa": [
+      "sms",
+      "call",
       "totp"
     ],
-    "documentation": "https://www.servus.ca/security/protect-yourself/two-step-authentication",
+    "documentation": "https://servus.ca/banking-updates/faqs",
+    "notes": "On first sign-in, Servus sends a code by text to a mobile number or by voice call to a landline.",
     "regions": [
       "ca"
     ],
