@@ -1,10 +1,13 @@
 {
   "ACTIVE 24": {
-    "domain": "active24.com",
+    "domain": "active24.cz",
     "tfa": [
-      "totp"
+      "totp",
+      "sms",
+      "email",
+      "u2f"
     ],
-    "documentation": "https://faq.active24.com/cz/183996-",
+    "documentation": "https://www.active24.cz/centrum-napovedy/dvoufaktorova-autentifikace",
     "categories": [
       "hosting"
     ],
